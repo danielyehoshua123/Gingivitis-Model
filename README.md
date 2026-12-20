@@ -85,9 +85,8 @@ python3 tools/run_model.py \
 The Stage 1 tooth segmentation dataset is publicly available on Mendeley Data (Hoang Bao Duy et al., 2024; `https://doi.org/10.17632/3253gj88rr.1`, CC BY 4.0). Institutional intraoral photographs are not included owing to patient privacy and ethical restrictions.
 
 ## Authors
-
-- Amir Sorani
 - Daniel E. Yehoshua
+- Amir Sorani
 - Shimon Berrebi
 - Ori Bryt
 - Bertha Demetriou
