@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+
+# Pipeline outputs & temporary directories
+final_result/
+predictions/
+temp_*/
+relevant_images/
+UI/temp_*/
+UI/relevant_images/
+
+# Local datasets (never commit patient photographs)
+downloads/
+ImagesandMasks/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
